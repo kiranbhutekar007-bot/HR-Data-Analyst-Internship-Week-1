@@ -1,0 +1,151 @@
+Employee_ID,Name,Age,Gender,Department,Job_Role,Joining_Date,Salary,Performance_Rating,Experience_Years,Attendance_Percentage
+EMP001,Tanvi Shinde,28.0,Female,Marketing,Content Specialist,2023-08-03,46500.0,3.0,0.2,92.6
+EMP002,Tanvi Shinde,23.0,Prefer not to say,Sales,Sales Executive,2018-03-25,41500.0,3.0,0.1,72.7
+EMP003,Kunal Jadhav,58.0,Non-binary,Sales,Sales Executive,2020-09-27,94500.0,4.0,7.0,76.5
+EMP004,Priya Patil,42.0,Prefer not to say,HR,HR Analyst,2018-12-19,55000.0,3.0,2.2,81.6
+EMP005,Nikhil Yadav,45.0,Male,IT,Software Developer,2020-01-21,47500.0,4.0,2.0,96.8
+EMP006,Rohan Gupta,35.0,Prefer not to say,IT,Data Analyst,2020-04-05,104000.0,4.0,11.6,96.3
+EMP007,Kavya Iyer,44.0,Male,HR,HR Analyst,2016-10-19,78500.0,4.0,8.5,91.1
+EMP008,Pooja Pawar,36.0,Non-binary,Marketing,Marketing Executive,2022-03-31,54500.0,5.0,2.6,89.9
+EMP009,Kunal Jadhav,23.0,Male,HR,HR Analyst,2022-05-12,56500.0,2.0,2.0,97.6
+EMP010,Tanvi Shinde,46.0,Non-binary,Sales,Business Development Associate,2024-05-09,62000.0,2.0,22.1,75.9
+EMP011,Riya Nair,48.0,Female,Operations,Operations Executive,2021-09-18,56500.0,3.0,22.4,86.5
+EMP012,Kavya Iyer,30.0,Prefer not to say,IT,Data Analyst,2020-04-12,88000.0,3.0,6.3,73.8
+EMP013,Kunal Jadhav,21.0,Female,Operations,Process Analyst,2024-08-14,62000.0,5.0,0.0,93.0
+EMP014,Sneha More,31.0,Female,Sales,Business Development Associate,2021-08-12,101500.0,5.0,5.0,79.4
+EMP015,Akash Singh,53.0,Female,Finance,Payroll Executive,2024-09-24,36500.0,4.0,15.2,87.1
+EMP016,Pooja Pawar,52.0,Female,operations,Accountant,2019-06-13,99500.0,5.0,0.5,95.3
+EMP017,Vivek Kulkarni,26.0,Male,Operations,Team Lead,2024-08-02,63500.0,2.0,0.5,93.3
+EMP018,Tanvi Shinde,56.0,Male,Sales,Business Development Associate,2026-06-01,66500.0,4.0,4.1,99.0
+EMP019,Pooja Pawar,38.0,Male,Finance,Accountant,2017-05-10,76500.0,3.0,24.9,86.5
+EMP020,Priya Patil,22.0,Male,Finance,Accountant,2023-01-28,42500.0,3.0,1.0,74.0
+EMP021,Nikhil Yadav,42.0,Prefer not to say,IT,IT Support Analyst,2017-06-25,62000.0,4.0,1.6,78.0
+EMP022,Priya Patil,47.0,Female,Sales,Sales Executive,2021-03-27,32000.0,3.0,4.8,83.9
+EMP023,Mansi Chavan,42.0,Male,Sales,Account Manager,2017-07-28,33000.0,3.0,17.6,87.0
+EMP024,Priya Patil,36.0,Female,Sales,Sales Executive,2017-02-05,30000.0,4.0,14.0,96.0
+EMP025,Sahil Verma,31.0,Female,HR,Recruiter,2017-11-05,63000.0,5.0,4.5,97.3
+EMP026,Riya Nair,50.0,Male,Finance,Accountant,2023-06-04,80500.0,4.0,7.1,93.9
+EMP027,Priya Patil,34.0,Prefer not to say,it,Payroll Executive,2016-08-22,71000.0,4.0,13.0,92.9
+EMP028,Pooja Pawar,31.0,Prefer not to say,Operations,Operations Executive,2016-10-05,65000.0,4.0,0.6,73.9
+EMP029,Akash Singh,36.0,Non-binary,Operations,Process Analyst,2022-05-04,27000.0,2.0,9.3,90.4
+EMP030,Rahul Deshmukh,41.0,Female,HR,Recruiter,2019-07-19,56000.0,4.0,5.0,80.4
+EMP031,Isha Mehta,57.0,Female,Finance,Operations Executive,2026-06-19,30000.0,3.0,24.9,86.5
+EMP032,Akash Singh,38.0,Female,Finance,Payroll Executive,2025-01-18,91500.0,4.0,3.0,89.1
+EMP033,Neha Joshi,40.0,Male,Operations,Process Analyst,2025-12-23,32500.0,5.0,18.6,79.4
+EMP034,Riya Nair,59.0,Non-binary,Finance,Accountant,2021-09-01,52000.0,4.0,5.3,95.9
+EMP035,Sneha More,48.0,Prefer not to say,IT,System Administrator,2018-12-08,27500.0,3.0,20.7,75.7
+EMP036,Isha Mehta,21.0,Male,Operations,Process Analyst,2016-05-27,100500.0,4.0,0.0,76.2
+EMP037,Isha Mehta,23.0,Male,HR,HR Analyst,2026-01-29,97000.0,4.0,0.9,96.1
+EMP038,Vivek Kulkarni,27.0,Male,HR,HR Executive,2024-05-27,69500.0,5.0,2.5,99.3
+EMP039,Pooja Pawar,47.0,Non-binary,HR,HR Executive,2024-12-29,83500.0,3.0,0.6,98.1
+EMP040,Omkar Sane,27.0,Non-binary,Marketing,Digital Marketing Analyst,2026-04-19,27000.0,3.0,2.7,77.6
+EMP041,Rohan Gupta,35.0,Non-binary,HR,HR Analyst,2024-09-02,39500.0,3.0,0.4,96.2
+EMP042,Rohan Gupta,46.0,Male,Operations,Team Lead,2025-11-01,92500.0,3.0,17.0,72.8
+EMP043,Akash Singh,23.0,Female,Finance,Financial Analyst,2022-10-19,59000.0,4.0,6.7,80.8
+EMP044,Aditya Shah,33.0,Non-binary,Operations,Process Analyst,2022-01-14,81500.0,1.0,3.3,97.9
+EMP045,Ananya Rao,42.0,Prefer not to say,IT,Data Analyst,2021-09-08,77500.0,2.0,13.7,97.2
+EMP046,Sneha More,39.0,Non-binary,marketing,Account Manager,2024-05-22,62000.0,4.0,10.5,82.6
+EMP047,Omkar Sane,21.0,Prefer not to say,Operations,Process Analyst,2019-08-12,41000.0,4.0,0.0,89.0
+EMP048,Rahul Deshmukh,34.0,Non-binary,Marketing,Content Specialist,2023-05-22,62000.0,5.0,7.2,92.6
+EMP049,Aditya Shah,38.0,Male,Marketing,Marketing Executive,2025-01-16,101000.0,3.0,2.1,86.5
+EMP050,Nikhil Yadav,36.0,Male,IT,System Administrator,2025-12-08,73500.0,4.0,15.0,84.8
+EMP051,Neha Joshi,46.0,Prefer not to say,Sales,Sales Executive,2024-08-20,77000.0,3.0,6.7,93.0
+EMP052,Omkar Sane,54.0,Non-binary,HR,Recruiter,,69000.0,5.0,11.6,75.4
+EMP053,Riya Nair,53.0,Prefer not to say,Operations,Process Analyst,2025-08-29,97500.0,3.0,10.7,76.5
+EMP054,Ananya Rao,38.0,Male,MARKETING,Recruiter,2016-11-13,66000.0,4.0,13.8,79.7
+EMP055,Aditya Shah,41.0,Female,Finance,Financial Analyst,2017-09-17,30500.0,2.0,18.8,82.7
+EMP056,Nikhil Yadav,42.0,Female,Sales,Business Development Associate,2026-02-23,57500.0,3.0,11.9,83.8
+EMP057,Mansi Chavan,51.0,Male,Sales,Account Manager,2026-09-10,52500.0,4.0,0.1,95.9
+EMP058,Sneha More,38.0,Prefer not to say,FINANCE,HR Executive,2020-07-14,26500.0,3.0,7.8,91.0
+EMP059,Mansi Chavan,55.0,Male,Finance,Process Analyst,2023-03-17,56000.0,4.0,0.7,72.8
+EMP060,Sahil Verma,24.0,Non-binary,HR,Recruiter,2025-11-12,50500.0,3.0,1.0,81.5
+EMP061,Rahul Deshmukh,26.0,Female,sales,Accountant,2018-07-07,84500.0,2.0,2.8,98.7
+EMP062,Nikhil Yadav,33.0,Male,HR,Recruiter,2017-04-13,74500.0,3.0,10.9,85.3
+EMP063,Sneha More,37.0,Non-binary,Marketing,Marketing Executive,2017-04-14,37500.0,4.0,13.0,92.9
+EMP064,Aditya Shah,22.0,Female,Operations,Team Lead,2026-07-23,70500.0,5.0,1.0,82.5
+EMP065,Nikhil Yadav,38.0,Female,Marketing,Digital Marketing Analyst,2017-05-10,86500.0,4.0,1.6,88.8
+EMP066,Riya Nair,48.0,Female,Operations,Process Analyst,2020-09-16,29500.0,4.0,16.5,72.4
+EMP067,Kavya Iyer,50.0,Prefer not to say,Hr,Financial Analyst,2019-01-11,59500.0,4.0,17.7,99.0
+EMP068,Omkar Sane,58.0,Male,Sales,Account Manager,2025-11-20,93000.0,3.0,6.7,74.4
+EMP069,Rohan Gupta,45.0,Non-binary,Operations,Process Analyst,2019-12-24,64000.0,3.0,8.4,85.7
+EMP070,Riya Nair,38.0,Male,Operations,Team Lead,2020-07-22,66000.0,3.0,10.0,78.8
+EMP071,Ananya Rao,52.0,Non-binary,Sales,Account Manager,2018-09-23,25500.0,3.0,11.2,83.3
+EMP072,Rohan Gupta,54.0,Non-binary,Finance,Process Analyst,2021-02-01,104500.0,4.0,8.6,81.9
+EMP073,Sneha More,28.0,Male,HR,HR Executive,2023-09-27,49500.0,4.0,5.8,98.6
+EMP074,Aditya Shah,38.0,Non-binary,Marketing,Marketing Executive,2017-02-15,72000.0,4.0,6.9,88.7
+EMP075,Tanvi Shinde,32.0,Non-binary,Finance,Payroll Executive,2016-08-11,81500.0,2.0,3.6,73.3
+EMP076,Sneha More,52.0,Female,HR,Recruiter,2019-10-27,25000.0,3.0,2.6,85.4
+EMP077,Vivek Kulkarni,38.0,Male,Sales,Business Development Associate,2016-08-07,56500.0,2.0,6.6,89.6
+EMP078,Kavya Iyer,26.0,Male,Finance,Payroll Executive,2024-11-12,33500.0,4.0,5.0,89.0
+EMP079,Kavya Iyer,38.0,Female,Sales,Business Development Associate,2022-05-18,48000.0,4.0,22.7,84.0
+EMP080,Pooja Pawar,27.0,Male,Marketing,Content Specialist,2017-10-05,62000.0,3.0,6.0,90.5
+EMP081,Ananya Rao,31.0,Non-binary,IT,System Administrator,2018-08-06,60500.0,4.0,0.0,80.2
+EMP082,Aditya Shah,35.0,Prefer not to say,IT,Software Developer,2026-06-21,88000.0,4.0,13.9,90.5
+EMP083,Ananya Rao,35.0,Non-binary,Operations,Process Analyst,2017-11-10,97500.0,4.0,9.7,74.0
+EMP084,Omkar Sane,50.0,Female,IT,Software Developer,2021-07-15,80500.0,5.0,17.2,86.0
+EMP085,Nikhil Yadav,41.0,Female,Sales,Business Development Associate,2025-08-25,62000.0,3.0,12.7,86.5
+EMP086,Rohan Gupta,57.0,Male,Finance,Payroll Executive,2026-04-10,85500.0,3.0,1.0,86.5
+EMP087,Sneha More,52.0,Non-binary,hr,Account Manager,2017-03-04,62000.0,3.0,24.2,81.0
+EMP088,Rahul Deshmukh,52.0,Non-binary,Marketing,Digital Marketing Analyst,2021-02-05,100500.0,4.0,7.2,87.4
+EMP089,Tanvi Shinde,28.0,Prefer not to say,Finance,Financial Analyst,2023-05-17,56500.0,3.0,7.0,99.7
+EMP090,Aditya Shah,33.0,Non-binary,IT,IT Support Analyst,2016-07-30,74500.0,3.0,6.7,84.4
+EMP091,Pooja Pawar,49.0,Male,Finance,Financial Analyst,2024-12-17,62000.0,1.0,22.0,89.6
+EMP092,Neha Joshi,21.0,Male,Operations,Process Analyst,2021-03-05,31500.0,5.0,0.0,97.6
+EMP093,Omkar Sane,39.0,Male,Marketing,Digital Marketing Analyst,2018-09-25,46000.0,4.0,9.7,99.4
+EMP094,Mansi Chavan,59.0,Non-binary,HR,HR Analyst,2024-11-09,95000.0,5.0,12.7,79.7
+EMP095,Vivek Kulkarni,21.0,Prefer not to say,Finance,Payroll Executive,2021-06-28,48000.0,3.0,0.0,100.0
+EMP096,Aditya Shah,43.0,Male,Sales,Business Development Associate,2025-10-01,86000.0,3.0,7.6,98.1
+EMP097,Sahil Verma,35.0,Prefer not to say,Sales,Business Development Associate,2026-03-30,57500.0,3.0,12.8,85.2
+EMP098,Neha Joshi,30.0,Prefer not to say,Marketing,Marketing Executive,2025-10-02,27000.0,3.0,5.0,88.5
+EMP099,Riya Nair,50.0,Non-binary,Operations,Process Analyst,2016-11-02,35500.0,5.0,0.4,99.2
+EMP100,Kunal Jadhav,46.0,Prefer not to say,Operations,Team Lead,2020-04-05,93000.0,3.0,16.2,96.1
+EMP101,Mansi Chavan,38.0,Female,IT,Software Developer,2017-01-05,79500.0,3.0,1.2,78.4
+EMP102,Isha Mehta,31.0,Non-binary,Sales,Account Manager,,97000.0,2.0,7.6,94.3
+EMP103,Kavya Iyer,36.0,Prefer not to say,HR,HR Analyst,2016-11-19,70000.0,4.0,8.5,76.8
+EMP104,Rohan Gupta,36.0,Female,IT,Digital Marketing Analyst,2021-02-25,71000.0,3.0,8.0,89.9
+EMP105,Mansi Chavan,55.0,Non-binary,Operations,Financial Analyst,2023-03-02,60000.0,3.0,3.9,88.5
+EMP106,Nikhil Yadav,33.0,Non-binary,Finance,Payroll Executive,2020-01-10,93000.0,2.0,12.0,82.7
+EMP107,Priya Patil,22.0,Prefer not to say,Finance,Financial Analyst,,77500.0,3.0,1.0,87.8
+EMP108,Vivek Kulkarni,59.0,Female,HR,HR Analyst,2024-06-21,41500.0,3.0,20.0,79.0
+EMP109,Ananya Rao,23.0,Non-binary,Marketing,Content Specialist,2017-01-04,59500.0,4.0,0.9,86.5
+EMP110,Rohan Gupta,32.0,Male,finance,Account Manager,2021-08-17,87500.0,5.0,2.4,82.2
+EMP111,Pooja Pawar,39.0,Prefer not to say,Sales,Business Development Associate,2017-07-30,51500.0,3.0,14.2,99.0
+EMP112,Rohan Gupta,26.0,Prefer not to say,Finance,Payroll Executive,2023-07-18,25000.0,4.0,4.7,84.7
+EMP113,Kavya Iyer,27.0,Male,Finance,Payroll Executive,2019-09-05,62000.0,4.0,4.7,98.4
+EMP114,Priya Patil,50.0,Non-binary,IT,System Administrator,2026-08-11,48500.0,3.0,22.7,75.9
+EMP115,Tanvi Shinde,27.0,Prefer not to say,IT,IT Support Analyst,2026-08-24,62000.0,3.0,1.6,82.4
+EMP116,Isha Mehta,27.0,Male,Sales,Account Manager,2023-09-28,74000.0,5.0,5.8,79.8
+EMP117,Isha Mehta,36.0,Female,Sales,Account Manager,2023-03-26,32000.0,4.0,13.7,87.2
+EMP118,Kavya Iyer,33.0,Female,Finance,Accountant,2018-05-18,62000.0,4.0,12.0,74.6
+EMP119,Aditya Shah,38.0,Male,Finance,Accountant,2022-03-20,87500.0,3.0,15.0,95.2
+EMP120,Tanvi Shinde,30.0,Non-binary,Finance,Accountant,2017-06-16,72500.0,3.0,7.9,99.6
+EMP121,Sneha More,22.0,Non-binary,IT,Software Developer,2016-03-05,53000.0,3.0,0.3,88.5
+EMP122,Nikhil Yadav,47.0,Female,HR,Recruiter,,84500.0,3.0,13.2,93.8
+EMP123,Ananya Rao,35.0,Prefer not to say,Operations,Team Lead,2021-11-05,27500.0,4.0,14.0,96.3
+EMP124,Omkar Sane,24.0,Female,IT,Software Developer,2023-12-27,92500.0,3.0,3.0,75.0
+EMP125,Kunal Jadhav,59.0,Prefer not to say,Finance,Payroll Executive,2023-12-26,34000.0,4.0,3.7,88.4
+EMP126,Tanvi Shinde,39.0,Male,Operations,Process Analyst,2025-07-25,73000.0,2.0,8.6,86.5
+EMP127,Mansi Chavan,35.0,Non-binary,Sales,Business Development Associate,2019-07-04,91000.0,3.0,6.2,92.4
+EMP128,Rahul Deshmukh,44.0,Prefer not to say,Finance,Accountant,2016-12-15,79500.0,3.0,22.9,74.6
+EMP129,Neha Joshi,44.0,Prefer not to say,Marketing,Digital Marketing Analyst,2019-09-12,69000.0,4.0,19.5,87.7
+EMP130,Neha Joshi,48.0,Male,Marketing,Marketing Executive,,82500.0,5.0,21.7,88.8
+EMP131,Rohan Gupta,51.0,Male,Marketing,Digital Marketing Analyst,2024-07-20,33000.0,4.0,5.6,82.3
+EMP132,Rohan Gupta,56.0,Non-binary,Operations,Process Analyst,,99500.0,4.0,0.7,79.5
+EMP133,Aarav Sharma,21.0,Female,Finance,Payroll Executive,2024-04-23,62000.0,4.0,0.0,73.9
+EMP134,Nikhil Yadav,34.0,Female,Operations,Operations Executive,2019-08-21,60500.0,2.0,5.3,80.7
+EMP135,Riya Nair,31.0,Prefer not to say,HR,Recruiter,2020-10-02,28000.0,2.0,8.3,84.4
+EMP136,Nikhil Yadav,34.0,Prefer not to say,Finance,Payroll Executive,2023-08-11,33000.0,3.0,10.6,79.9
+EMP137,Aditya Shah,40.0,Male,Marketing,Digital Marketing Analyst,2019-05-19,56000.0,4.0,0.9,72.2
+EMP138,Pooja Pawar,41.0,Non-binary,Finance,Accountant,2021-12-21,64500.0,3.0,2.5,75.6
+EMP139,Nikhil Yadav,23.0,Prefer not to say,Sales,Business Development Associate,2020-10-24,61000.0,2.0,1.3,80.8
+EMP140,Kavya Iyer,47.0,Prefer not to say,Marketing,Content Specialist,2026-08-17,57000.0,5.0,7.2,76.8
+EMP141,Sahil Verma,26.0,Non-binary,Finance,Payroll Executive,2016-11-18,32500.0,3.0,2.6,83.2
+EMP142,Aditya Shah,38.0,Non-binary,Finance,Financial Analyst,2021-09-19,37500.0,3.0,5.0,75.2
+EMP143,Rahul Deshmukh,30.0,Male,Marketing,Content Specialist,2024-07-10,36000.0,3.0,2.4,88.9
+EMP144,Kavya Iyer,50.0,Non-binary,Sales,Business Development Associate,2022-05-01,85500.0,3.0,18.9,97.9
+EMP145,Priya Patil,30.0,Non-binary,Finance,Payroll Executive,2022-08-19,62000.0,4.0,4.4,94.3
+EMP146,Rahul Deshmukh,40.0,Prefer not to say,IT,System Administrator,2023-03-25,27000.0,3.0,9.2,80.0
+EMP147,Aditya Shah,56.0,Non-binary,Operations,Team Lead,2022-05-30,84000.0,2.0,23.9,97.5
+EMP148,Rahul Deshmukh,53.0,Male,Sales,Sales Executive,2019-11-07,29000.0,2.0,3.8,97.2
+EMP149,Ananya Rao,49.0,Prefer not to say,HR,Recruiter,2026-04-17,66500.0,4.0,24.8,82.2
+EMP150,Sahil Verma,59.0,Non-binary,Finance,Financial Analyst,2022-04-04,62000.0,3.0,1.3,81.2
